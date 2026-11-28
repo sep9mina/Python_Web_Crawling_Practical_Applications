@@ -9,3 +9,6 @@
 
 ## week_06_exercise_11
 <img width="572" height="628" alt="image" src="https://github.com/user-attachments/assets/49d05718-59de-462c-97c6-2d07a1592ca2" />
+
+## week_06_exercise_12
+<img width="742" height="604" alt="image" src="https://github.com/user-attachments/assets/79b3b295-97db-48e9-add4-1a254279ae34" />
