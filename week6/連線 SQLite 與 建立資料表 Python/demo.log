@@ -1,0 +1,5 @@
+2026-11-28 22:25:46,276 [INFO] demo: 已連線 SQLite：books_demo.db
+2026-11-28 22:25:46,288 [INFO] demo: 已建立資料表 books
+2026-11-28 22:30:52,222 [INFO] demo: 已連線 SQLite：books_demo.db
+2026-11-28 22:30:52,222 [INFO] demo: 已建立資料表 books
+2026-11-28 22:30:52,234 [INFO] demo: 已寫入資料表 books
