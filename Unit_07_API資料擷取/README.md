@@ -1,4 +1,4 @@
-## 查看網站根目錄的
+## 查看網站根目錄
 #### https://www.scrapethissite.com/robots.txt
 <img width="379" height="134" alt="image" src="https://github.com/user-attachments/assets/f2a197cf-1e33-472f-b1f3-13cec9a65a4c" />
 #### 明確禁止爬取的路徑：/lessons/ 與 /faq/（針對所有爬蟲 User-agent: *）。
